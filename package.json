@@ -1,0 +1,22 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@grammyjs/conversations": "^2.1.1",
+    "@grammyjs/storage-free": "^2.5.1",
+    "better-sqlite3": "^12.9.0",
+    "dotenv": "^17.4.2",
+    "grammy": "^1.42.0"
+  }
+}
